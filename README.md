@@ -67,3 +67,21 @@ AI membantu menjelaskan konsep JavaScript, memberikan contoh kode, dan menelusur
 Saya menggunakan AI sebagai panduan belajar untuk memahami konsep DOM, event delegation, rendering data, validasi form, serta menelusuri pesan galat. AI membantu memberikan arahan dan menjelaskan langkah pengujian.
 
 Saya mengerjakan dan menyesuaikan kode sendiri, menjalankan halaman melalui server lokal, serta memeriksa hasil implementasi menggunakan browser DevTools. Pengujian dilakukan untuk memahami perilaku selector, rendering kartu, tombol filter, dan validasi form.
+
+
+
+
+## Pertemuan 25 — Koneksi PHP-MySQL (PDO) dan CRUD
+
+- Koneksi PDO yang membaca pengaturan dari .env.
+- CRUD tabel mahasiswa dengan prepared statement, validasi, dan token CSRF.
+- CRUD tabel kategori_darurat dari skema proyek tim (CareLink).
+- Screenshot hasil ada di folder worksheet-p25/screenshot.
+
+Cara menjalankan: salin folder ke C:\laragon\www\p25, impor kampus.sql ke database kampus, lalu buka http://localhost/p25/index.php.
+
+### Catatan penggunaan AI — Pertemuan 25
+
+Saya menggunakan AI untuk membantu menulis kode PHP, menyusun langkah pengerjaan, dan menelusuri galat. Fungsi e() dan CSRF berasal dari tugas P24 saya. Saya memasang, menjalankan, dan menguji aplikasinya di Laragon, serta mengambil screenshot hasilnya.
+
+
