@@ -84,6 +84,20 @@ Catatan: screenshot diambil ulang pada 23 Desember 2026. Versi PHP di screenshot
 ERD kelompok disimpan di repository kelompok: https://github.com/h8naf1/CareLink_Aku-Mah-Masih-Pemula/tree/main/docs/erd
 
 
+## Worksheet P23: PHP Modern, Dasar Sisi Server
+
+- `hello.php`, `typed.php`, `salam.php`, `index.php`, `config.php`: berkas Bagian 1 dan 3
+- `potongan-1.php` sampai `potongan-8.php`: potongan kode Bagian 2
+- `.env`, `.env.example`, `.gitignore`, `.htaccess`: konfigurasi
+- `screenshot/`: hasil di peramban
+
+Catatan: screenshot diambil pada 23 Desember 2026 dengan PHP 8.1.10, sedangkan di PDF tertulis 8.3.36, karena saya mengganti versi Laragon.
+
+### Catatan penggunaan AI — Pertemuan 23
+
+Saya menggunakan AI untuk membantu menulis berkas PHP sesuai worksheet. Saya menjalankannya di Laragon dan mengambil screenshot hasilnya sendiri.
+
+
 ## Pertemuan 24 — Form, Sesi, Autentikasi, dan Keamanan Dasar
 
 - Form kontak dengan validasi sisi server dan escape keluaran.
