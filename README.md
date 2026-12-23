@@ -83,6 +83,11 @@ Catatan: screenshot diambil ulang pada 23 Desember 2026. Versi PHP di screenshot
 
 ERD kelompok disimpan di repository kelompok: https://github.com/h8naf1/CareLink_Aku-Mah-Masih-Pemula/tree/main/docs/erd
 
+## Worksheet P21: SQL Query
+
+- `25523052_Hanafi Raihan Firmansyah Putra.pdf`: lembar worksheet
+- `p21_jawaban.sql`: query Bagian 1 sampai 4, dengan nomor soal di komentar
+
 
 ## Worksheet P23: PHP Modern, Dasar Sisi Server
 
