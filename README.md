@@ -69,6 +69,14 @@ Saya menggunakan AI sebagai panduan belajar untuk memahami konsep DOM, event del
 Saya mengerjakan dan menyesuaikan kode sendiri, menjalankan halaman melalui server lokal, serta memeriksa hasil implementasi menggunakan browser DevTools. Pengujian dilakukan untuk memahami perilaku selector, rendering kartu, tombol filter, dan validasi form.
 
 
+## Pertemuan 24 — Form, Sesi, Autentikasi, dan Keamanan Dasar
+
+- Form kontak dengan validasi sisi server dan escape keluaran.
+- Perbaikan halaman rentan: XSS dan hash md5.
+- Login dan logout berbasis sesi dengan password_hash dan token CSRF.
+- Screenshot hasil ada di folder worksheet-p24/screenshot.
+
+Cara menjalankan: salin folder ke C:\laragon\www\p24, lalu buka http://localhost/p24/login.php. Akun latihan: admin / rahasia123.
 
 
 ## Pertemuan 25 — Koneksi PHP-MySQL (PDO) dan CRUD
