@@ -76,6 +76,12 @@ Saya mengerjakan dan menyesuaikan kode sendiri, menjalankan halaman melalui serv
 
 Catatan: screenshot diambil ulang pada 23 Desember 2026. Versi PHP di screenshot adalah 8.1.10, sedangkan di PDF tertulis 8.3.36, karena di pertengahan semester saya mengganti versi Laragon.
 
+## Worksheet P19: Introduction to Database dan ERD
+
+- `25523052_Hanafi Raihan Firmansyah Putra.pdf`: lembar worksheet, termasuk ERD PustakaUII
+- `CareLink.drawio.png`: salinan ERD proyek kelompok (CareLink)
+
+ERD kelompok disimpan di repository kelompok: https://github.com/h8naf1/CareLink_Aku-Mah-Masih-Pemula/tree/main/docs/erd
 
 
 ## Pertemuan 24 — Form, Sesi, Autentikasi, dan Keamanan Dasar
