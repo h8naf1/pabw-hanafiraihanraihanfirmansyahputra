@@ -68,6 +68,15 @@ Saya menggunakan AI sebagai panduan belajar untuk memahami konsep DOM, event del
 
 Saya mengerjakan dan menyesuaikan kode sendiri, menjalankan halaman melalui server lokal, serta memeriksa hasil implementasi menggunakan browser DevTools. Pengujian dilakukan untuk memahami perilaku selector, rendering kartu, tombol filter, dan validasi form.
 
+## Worksheet P18: Pengenalan Sisi Server dan Penyiapan Lingkungan
+
+- `25523052_Hanafi Raihan Firmansyah Putra.pdf`: lembar worksheet
+- `01-info-php.png`: screenshot `http://localhost/info.php`
+- `info.php`: berkas untuk menampilkan informasi PHP
+
+Catatan: screenshot diambil ulang pada 23 Desember 2026. Versi PHP di screenshot adalah 8.1.10, sedangkan di PDF tertulis 8.3.36, karena di pertengahan semester saya mengganti versi Laragon.
+
+
 
 ## Pertemuan 24 — Form, Sesi, Autentikasi, dan Keamanan Dasar
 
